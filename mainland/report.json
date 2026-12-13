@@ -3,42 +3,49 @@
   "schemaVersion": "1",
   "location": "mainland",
   "networkLabel": "mac-k8s-staging",
-  "runId": "f0725de3d74340cebf467877d53549f7",
-  "measuredAt": "2026-12-13T13:17:19.3229534+00:00",
-  "generatedAt": "2026-12-13T13:23:01.8839663+00:00",
-  "expiresAt": "2026-12-14T01:17:36.6435979+00:00",
+  "runId": "05d27ed91b3c4388b45360b980b08616",
+  "measuredAt": "2026-12-13T14:33:11.95172+00:00",
+  "generatedAt": "2026-12-13T15:00:32.9715544+00:00",
+  "expiresAt": "2026-12-14T02:33:32.3435178+00:00",
   "coverage": {
     "candidates": 7791,
-    "basicTested": 284,
-    "qualified": 17,
-    "notRun": 7507
+    "basicTested": 1947,
+    "qualified": 18,
+    "notRun": 5844
   },
   "codeVersion": "1.0.0",
-  "configurationHash": "63f6641ad58e7419fcbcfe442e2f7b8cf8cdbb62c1f2282c6f2edf7de5526448",
+  "configurationHash": "a2c118aeccff022ba9951ef1b7858b2d96afed56f5f5f41c409562961467ce90",
   "coreVersion": "v1.19.32",
   "uriCount": 17,
-  "clashCount": 17,
-  "shadowrocketCount": 17,
+  "clashCount": 18,
+  "shadowrocketCount": 18,
   "shadowrocketFormat": "clash-proxies-json-v1",
   "shadowrocketEncoding": "ascii-yaml",
   "issues": [
     {
       "node": {
-        "value": "a7fdb206e556b4f4289edf13a447eb8e46235a575a7c2dbc7fa1e5587339dc54"
+        "value": "c8f4d3fb849f3380d446b7c1307ffc36137a863cc59ef176cbce81ab095d1172"
+      },
+      "format": "uri",
+      "reason": "unsupported-lossless-serialization"
+    },
+    {
+      "node": {
+        "value": "1ef431252c36af628e6a8621644f72deb66d7ddb4e24c009f8e3fc5550492f73"
       },
       "format": "v2rayn",
       "reason": "unsupported-lossless-serialization"
     },
     {
       "node": {
-        "value": "a5b006efe92aec851c1412b24b80a1afb988999ffa1b1e52d8413390d625b98e"
+        "value": "c8f4d3fb849f3380d446b7c1307ffc36137a863cc59ef176cbce81ab095d1172"
       },
       "format": "v2rayn",
       "reason": "unsupported-lossless-serialization"
     },
     {
       "node": {
-        "value": "a428f9c97239b48ec7a904ef9cf1ef1f2e76ca1c7652e05187361c8de88a2f26"
+        "value": "c53ccf9424f55b693ebc087b97a3492b31077fddbf940fe537a7f9a55f12d049"
       },
       "format": "v2rayn",
       "reason": "unsupported-lossless-serialization"
@@ -52,47 +59,49 @@
     },
     {
       "node": {
-        "value": "a3c451c872e3e2771db78858720c3896134b50b60f7e9eb7663061fc65c4dbbc"
+        "value": "cbb1d40073abf2e35e0135260016a86d8befe4fd7856534626d7f32127108e87"
       },
       "format": "v2rayn",
       "reason": "unsupported-lossless-serialization"
     },
     {
       "node": {
-        "value": "a560f10030c02cae5d0aa8575c9dba75295d1e7d8c8420f6f9ece5ce7c93999c"
+        "value": "bba105fe2a636b7b2c495555fefa83bb938c8ad988b7af9e6962cd9fa01aefa3"
       },
       "format": "v2rayn",
       "reason": "unsupported-lossless-serialization"
     }
   ],
-  "v2rayNCount": 11,
+  "v2rayNCount": 12,
   "v2rayNFormat": "v2rayn-uri-v1",
   "v2rayNViews": {
     "web": [
-      "a74f8ef76f433b57bdc4c7ff404cb49a92727ee937dbd34c4be7273855a2f6eb",
-      "a5ab5728979f080bb8bd73c85dde0669e7ea25fd011c9242cb96cc6ace7f2668",
-      "a4ab79e840c9fa234feaf4e2fe122faf389bf89e5a0530fafa6b701c7a37afb6",
-      "cd1e2d16d3f96f5499c42246a7eff8cc04a5841bd69ef9d363e4272b29174bfe",
-      "a3e9c67853f2241326669147ffae1afb98e25b13945cd6a6ec6523ec190571ac",
-      "0564881e77de123f902aab5a0b75a56c59c2d8b743b6975686c2f20b2a91c48a",
-      "a5a54741c5e54d0a5e71902d69eb7322ba720fc6e14627122f8499f202e8fc04",
-      "d7819ceda617df4af38780c82eb10b064cc3395bb795e3600235c31515e4e263",
+      "e3606eb468b355ce9aff08715019a8ee2ce2c336f03f35113bc79db000aac64c",
+      "bc95914a93587a41d09c5936493f3331ac6d64de9619b38c237ce5365438b5c8",
+      "c0bae1e415aa7f1eaf4b56b3b4114c6c382bf726f12dbffce9e158a16755a83d",
+      "c5c48d2432ca63bc5631d733ac93331f9ab1ee736d70cbf12abfa901ba40987d",
+      "bd1141854ee311d20656431a3bac3c5c8a20b38650de499af9e4fa1c1a2bbc76",
       "12c487634ea52b55900a6a5ae52a9ab339a4b3c62e707fe23a16a141b264e52c",
-      "9b57b40f6f91e78d13410d38def5e39e10982d41b9d91dc4a43da20f654db851",
-      "cb9b88fedab117dd2423b343f41fec1518cd16bae4187442c68ad59b6baa211d"
+      "c8fc582a6658d939f08f10b188b05f06979896076973a40808dd516f8a878b4c",
+      "aa0fb184dac28996b4b55568ac9d2f62da8f48f63a32a25a3d762ad6916b9bb9",
+      "d58650a39a1f8e0561cef007c71fe8d294df118f615225d376e8eaa7245123c1",
+      "bd477a0c86141f370e40f57f77e02982a1cbbb7f3259e22d0d01f3c26a76a586",
+      "b00985fa95217903c7e5310b33a6084d83c863f46dd2d5e86acfea285285b7c0",
+      "9d3169a2d472a35675c04c6b0d7c09e7e88c22c4fbcdb8b2f87600d9cb5fada0"
     ],
     "download": [
-      "a4ab79e840c9fa234feaf4e2fe122faf389bf89e5a0530fafa6b701c7a37afb6",
-      "a3e9c67853f2241326669147ffae1afb98e25b13945cd6a6ec6523ec190571ac",
-      "0564881e77de123f902aab5a0b75a56c59c2d8b743b6975686c2f20b2a91c48a",
-      "a5a54741c5e54d0a5e71902d69eb7322ba720fc6e14627122f8499f202e8fc04",
-      "cd1e2d16d3f96f5499c42246a7eff8cc04a5841bd69ef9d363e4272b29174bfe",
-      "d7819ceda617df4af38780c82eb10b064cc3395bb795e3600235c31515e4e263",
-      "9b57b40f6f91e78d13410d38def5e39e10982d41b9d91dc4a43da20f654db851",
-      "a5ab5728979f080bb8bd73c85dde0669e7ea25fd011c9242cb96cc6ace7f2668",
+      "b00985fa95217903c7e5310b33a6084d83c863f46dd2d5e86acfea285285b7c0",
+      "c0bae1e415aa7f1eaf4b56b3b4114c6c382bf726f12dbffce9e158a16755a83d",
+      "bd477a0c86141f370e40f57f77e02982a1cbbb7f3259e22d0d01f3c26a76a586",
+      "aa0fb184dac28996b4b55568ac9d2f62da8f48f63a32a25a3d762ad6916b9bb9",
+      "c8fc582a6658d939f08f10b188b05f06979896076973a40808dd516f8a878b4c",
       "12c487634ea52b55900a6a5ae52a9ab339a4b3c62e707fe23a16a141b264e52c",
-      "a74f8ef76f433b57bdc4c7ff404cb49a92727ee937dbd34c4be7273855a2f6eb",
-      "cb9b88fedab117dd2423b343f41fec1518cd16bae4187442c68ad59b6baa211d"
+      "e3606eb468b355ce9aff08715019a8ee2ce2c336f03f35113bc79db000aac64c",
+      "bd1141854ee311d20656431a3bac3c5c8a20b38650de499af9e4fa1c1a2bbc76",
+      "9d3169a2d472a35675c04c6b0d7c09e7e88c22c4fbcdb8b2f87600d9cb5fada0",
+      "d58650a39a1f8e0561cef007c71fe8d294df118f615225d376e8eaa7245123c1",
+      "bc95914a93587a41d09c5936493f3331ac6d64de9619b38c237ce5365438b5c8",
+      "c5c48d2432ca63bc5631d733ac93331f9ab1ee736d70cbf12abfa901ba40987d"
     ]
   },
   "sourceCoverage": [
@@ -176,29 +185,29 @@
     }
   ],
   "pipeline": {
-    "basicTested": 284,
-    "basicPassed": 43,
-    "downloadStarted": 22,
-    "downloadPassed": 18,
-    "downloadFailed": 4,
-    "downloadIncomplete": 21,
-    "finalRechecked": 18,
-    "finalPassed": 17,
+    "basicTested": 1947,
+    "basicPassed": 106,
+    "downloadStarted": 93,
+    "downloadPassed": 30,
+    "downloadFailed": 62,
+    "downloadIncomplete": 14,
+    "finalRechecked": 30,
+    "finalPassed": 18,
     "carried": 21,
-    "priorityDownloadSeconds": 114.11775800000001,
-    "discoveryDownloadSeconds": 179.69140610000002,
+    "priorityDownloadSeconds": 158.4054447,
+    "discoveryDownloadSeconds": 1435.6546666000004,
     "publishedReference": "network",
     "publishedNotRetested": 0,
     "publishedNotRetestedFraction": 0,
-    "discoveryNewQualified": 10,
-    "fastFailWouldReject": 241,
+    "discoveryNewQualified": 16,
+    "fastFailWouldReject": 1835,
     "fastFailFalseReject": 0
   },
   "probeCoverage": [
     {
       "probeId": "basic",
-      "total": 17,
-      "passed": 17,
+      "total": 18,
+      "passed": 18,
       "failed": 0,
       "notRun": 0,
       "indeterminate": 0,
@@ -206,8 +215,8 @@
     },
     {
       "probeId": "web",
-      "total": 17,
-      "passed": 17,
+      "total": 18,
+      "passed": 18,
       "failed": 0,
       "notRun": 0,
       "indeterminate": 0,
@@ -215,8 +224,8 @@
     },
     {
       "probeId": "download",
-      "total": 17,
-      "passed": 17,
+      "total": 18,
+      "passed": 18,
       "failed": 0,
       "notRun": 0,
       "indeterminate": 0,
@@ -229,637 +238,21 @@
   },
   "nodes": [
     {
-      "id": "a3e9c67853f2241326669147ffae1afb98e25b13945cd6a6ec6523ec190571ac",
-      "name": "\uD83C\uDDF3\uD83C\uDDF1\u8377\u5170 342ms 4MB/s \u5168\u80FD",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "NL",
-      "medianLatencyMs": 342.1429,
-      "medianBytesPerSecond": 3957707.697141299,
-      "finalRecheckAt": "2026-12-13T13:22:43.216247+00:00",
-      "isAllRoundExcellent": true,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6435979+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6435979+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 342.1429,
-            "p90Ms": 1446.1579,
-            "jitterMs": 518.0960323334972
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:17:46.1191615+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 3957707.697141299,
-            "minimumBytesPerSecond": 2412837.805887289,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 3.4766564,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 3.4766564,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.524487,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.524487,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.216247+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "cd1e2d16d3f96f5499c42246a7eff8cc04a5841bd69ef9d363e4272b29174bfe",
-      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 354ms 3.4MB/s \u5168\u80FD",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "SG",
-      "medianLatencyMs": 354.42740000000003,
-      "medianBytesPerSecond": 3399251.2806432177,
-      "finalRecheckAt": "2026-12-13T13:22:43.2093141+00:00",
-      "isAllRoundExcellent": true,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6622705+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6622705+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 354.42740000000003,
-            "p90Ms": 1438.615,
-            "jitterMs": 511.8122142398467
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:17:57.8701836+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 3399251.2806432177,
-            "minimumBytesPerSecond": 2061101.4801213455,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 4.0699636,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 4.0699636,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.7707194,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.7707194,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.2093141+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a5ab5728979f080bb8bd73c85dde0669e7ea25fd011c9242cb96cc6ace7f2668",
-      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 237ms 2.3MB/s \u5168\u80FD",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "US",
-      "medianLatencyMs": 236.8597,
-      "medianBytesPerSecond": 2290769.320893145,
-      "finalRecheckAt": "2026-12-13T13:22:43.4437988+00:00",
-      "isAllRoundExcellent": true,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:41.1362121+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:41.1362121+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 236.8597,
-            "p90Ms": 1406.7595,
-            "jitterMs": 484.60488399647465
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:18:05.9396377+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 2290769.320893145,
-            "minimumBytesPerSecond": 1597301.3732711484,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 5.2517378,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 5.2517378,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 2.8109722,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 2.8109722,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.4437988+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a74f8ef76f433b57bdc4c7ff404cb49a92727ee937dbd34c4be7273855a2f6eb",
-      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 520ms 2.1MB/s \u5168\u80FD",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "US",
-      "medianLatencyMs": 519.52535,
-      "medianBytesPerSecond": 2097970.934250202,
-      "finalRecheckAt": "2026-12-13T13:22:43.445733+00:00",
-      "isAllRoundExcellent": true,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:18:06.3966624+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:18:06.3966624+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 519.52535,
-            "p90Ms": 1282.6856,
-            "jitterMs": 431.8468337767586
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:21:31.3329753+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 2097970.934250202,
-            "minimumBytesPerSecond": 1345417.7131805245,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 6.2349469,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 6.2349469,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 2.94283,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 2.94283,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.445733+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a4ab79e840c9fa234feaf4e2fe122faf389bf89e5a0530fafa6b701c7a37afb6",
-      "name": "\uD83C\uDDF3\uD83C\uDDF1\u8377\u5170 575ms 4.4MB/s \u7A33\u5B9A",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "NL",
-      "medianLatencyMs": 575.2296,
-      "medianBytesPerSecond": 4379045.656166565,
-      "finalRecheckAt": "2026-12-13T13:22:43.2134715+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6613035+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6613035+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 575.2296,
-            "p90Ms": 1434.2566,
-            "jitterMs": 485.0347153305111
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:18:11.4435711+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 4379045.656166565,
-            "minimumBytesPerSecond": 2090641.4810976768,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 4.0124565,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 4.0124565,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.2581434,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.2581434,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.2134715+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "0564881e77de123f902aab5a0b75a56c59c2d8b743b6975686c2f20b2a91c48a",
-      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 365ms 3.9MB/s \u9AD8\u901F",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "SG",
-      "medianLatencyMs": 364.78165,
-      "medianBytesPerSecond": 3863672.8048197757,
-      "finalRecheckAt": "2026-12-13T13:22:43.2106896+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:18:01.9643409+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:18:01.9643409+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 364.78165,
-            "p90Ms": 1979.7998,
-            "jitterMs": 673.9882516707065
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:21:22.1511744+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 3863672.8048197757,
-            "minimumBytesPerSecond": 2045065.1617365223,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 4.1018781,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 4.1018781,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.4762749,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.4762749,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.2106896+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a5a54741c5e54d0a5e71902d69eb7322ba720fc6e14627122f8499f202e8fc04",
-      "name": "\uD83C\uDDF3\uD83C\uDDF1\u8377\u5170 341ms 3.7MB/s \u9AD8\u901F",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "NL",
-      "medianLatencyMs": 340.5883,
-      "medianBytesPerSecond": 3654978.3694523843,
-      "finalRecheckAt": "2026-12-13T13:22:43.4524286+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.3155437+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.3155437+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 340.5883,
-            "p90Ms": 2038.8599,
-            "jitterMs": 670.0744583965568
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:17:51.8030159+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 3654978.3694523843,
-            "minimumBytesPerSecond": 2203923.8456051485,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 3.806215,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 3.806215,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.6428817,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.6428817,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.4524286+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a7fdb206e556b4f4289edf13a447eb8e46235a575a7c2dbc7fa1e5587339dc54",
-      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 296ms 2.7MB/s \u9AD8\u901F",
+      "id": "1ef431252c36af628e6a8621644f72deb66d7ddb4e24c009f8e3fc5550492f73",
+      "name": "\uD83C\uDDEF\uD83C\uDDF5\u65E5\u672C 260ms 2.7MB/s \u53EF\u7528",
       "uriAvailable": true,
       "v2rayNAvailable": false,
-      "country": "US",
-      "medianLatencyMs": 296.4318,
-      "medianBytesPerSecond": 2674766.261204432,
-      "finalRecheckAt": "2026-12-13T13:22:43.681053+00:00",
+      "country": "JP",
+      "medianLatencyMs": 260.34950000000003,
+      "medianBytesPerSecond": 2723038.3892205367,
+      "finalRecheckAt": "2026-12-13T15:00:12.4817013+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:18:52.5541062+00:00",
+          "checkedAt": "2026-12-13T14:33:41.954296+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -872,13 +265,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:18:52.5541062+00:00",
+          "checkedAt": "2026-12-13T14:33:41.954296+00:00",
           "metrics": {
             "sampleCount": 6,
             "successCount": 6,
-            "medianMs": 296.4318,
-            "p90Ms": 2013.9291,
-            "jitterMs": 814.8379063454696
+            "medianMs": 260.34950000000003,
+            "p90Ms": 1844.0911,
+            "jitterMs": 640.7073517862827
           },
           "reasonCode": null
         },
@@ -886,30 +279,30 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:22:06.9741029+00:00",
+          "checkedAt": "2026-12-13T14:35:04.8392282+00:00",
           "metrics": {
             "sampleCount": 2,
             "validSampleCount": 2,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 2674766.261204432,
-            "minimumBytesPerSecond": 1638274.3776326838,
+            "medianBytesPerSecond": 2723038.3892205367,
+            "minimumBytesPerSecond": 1349303.6325324345,
             "speedIsLowerBound": false,
             "samples": [
               {
                 "Bytes": 8388608,
-                "Seconds": 5.1203926,
+                "Seconds": 6.2169906,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 5.1203926,
+                "TransferSeconds": 6.2169906,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
                 "Bytes": 8388608,
-                "Seconds": 2.2603138,
+                "Seconds": 2.0476135,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 2.2603138,
+                "TransferSeconds": 2.0476135,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               }
@@ -921,7 +314,7 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.681053+00:00",
+          "checkedAt": "2026-12-13T15:00:12.4817013+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -933,21 +326,21 @@
       ]
     },
     {
-      "id": "d7819ceda617df4af38780c82eb10b064cc3395bb795e3600235c31515e4e263",
-      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 401ms 3.1MB/s \u9AD8\u901F",
+      "id": "c0bae1e415aa7f1eaf4b56b3b4114c6c382bf726f12dbffce9e158a16755a83d",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 390ms 1.9MB/s \u53EF\u7528",
       "uriAvailable": true,
       "v2rayNAvailable": true,
-      "country": "SG",
-      "medianLatencyMs": 401.17555000000004,
-      "medianBytesPerSecond": 3083135.372165531,
-      "finalRecheckAt": "2026-12-13T13:22:43.4420716+00:00",
+      "country": "US",
+      "medianLatencyMs": 390.1316,
+      "medianBytesPerSecond": 1880421.8288273541,
+      "finalRecheckAt": "2026-12-13T15:00:12.7102123+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6606733+00:00",
+          "checkedAt": "2026-12-13T14:51:32.5938419+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -960,13 +353,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.6606733+00:00",
+          "checkedAt": "2026-12-13T14:51:32.5938419+00:00",
           "metrics": {
             "sampleCount": 6,
             "successCount": 6,
-            "medianMs": 401.17555000000004,
-            "p90Ms": 2291.0277,
-            "jitterMs": 809.3172191419927
+            "medianMs": 390.1316,
+            "p90Ms": 1504.7713,
+            "jitterMs": 519.3810608716067
           },
           "reasonCode": null
         },
@@ -974,30 +367,30 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:19:26.0711709+00:00",
+          "checkedAt": "2026-12-13T14:53:16.6155425+00:00",
           "metrics": {
             "sampleCount": 2,
             "validSampleCount": 2,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 3083135.372165531,
-            "minimumBytesPerSecond": 1875890.1054952932,
+            "medianBytesPerSecond": 1880421.8288273541,
+            "minimumBytesPerSecond": 934858.7842021877,
             "speedIsLowerBound": false,
             "samples": [
               {
                 "Bytes": 8388608,
-                "Seconds": 4.4718014,
+                "Seconds": 8.9731285,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 4.4718014,
+                "TransferSeconds": 8.9731285,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
                 "Bytes": 8388608,
-                "Seconds": 1.955213,
+                "Seconds": 2.9683839,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 1.955213,
+                "TransferSeconds": 2.9683839,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               }
@@ -1009,7 +402,7 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.4420716+00:00",
+          "checkedAt": "2026-12-13T15:00:12.7102123+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1021,109 +414,21 @@
       ]
     },
     {
-      "id": "a5b006efe92aec851c1412b24b80a1afb988999ffa1b1e52d8413390d625b98e",
-      "name": "\uD83C\uDDE9\uD83C\uDDEA\u5FB7\u56FD 375ms 3MB/s \u53EF\u7528",
-      "uriAvailable": true,
-      "v2rayNAvailable": false,
-      "country": "DE",
-      "medianLatencyMs": 375.10495000000003,
-      "medianBytesPerSecond": 3009020.6709805946,
-      "finalRecheckAt": "2026-12-13T13:22:43.6835764+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:42.5305372+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:42.5305372+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 375.10495000000003,
-            "p90Ms": 2129.7064,
-            "jitterMs": 816.9133015520017
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:18:59.4077404+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 3009020.6709805946,
-            "minimumBytesPerSecond": 1406171.7514301206,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 5.9655643,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 5.9655643,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.818917,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.818917,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.6835764+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "9b57b40f6f91e78d13410d38def5e39e10982d41b9d91dc4a43da20f654db851",
-      "name": "\uD83C\uDDE9\uD83C\uDDEA\u5FB7\u56FD 658ms 2.9MB/s \u53EF\u7528",
+      "id": "e3606eb468b355ce9aff08715019a8ee2ce2c336f03f35113bc79db000aac64c",
+      "name": "\uD83C\uDDEF\uD83C\uDDF5\u65E5\u672C 117ms \u2265970KB/s \u7A33\u5B9A",
       "uriAvailable": true,
       "v2rayNAvailable": true,
-      "country": "DE",
-      "medianLatencyMs": 658.1355,
-      "medianBytesPerSecond": 2872878.4054542584,
-      "finalRecheckAt": "2026-12-13T13:22:43.9067691+00:00",
+      "country": "JP",
+      "medianLatencyMs": 117.4209,
+      "medianBytesPerSecond": 969775.4530235825,
+      "finalRecheckAt": "2026-12-13T15:00:12.4817057+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.1158808+00:00",
+          "checkedAt": "2026-12-13T14:46:07.3858218+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1136,13 +441,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.1158808+00:00",
+          "checkedAt": "2026-12-13T14:46:07.3858218+00:00",
           "metrics": {
             "sampleCount": 6,
             "successCount": 6,
-            "medianMs": 658.1355,
-            "p90Ms": 4272.6122,
-            "jitterMs": 1631.1688631861282
+            "medianMs": 117.4209,
+            "p90Ms": 498.2707,
+            "jitterMs": 174.30668553327365
           },
           "reasonCode": null
         },
@@ -1150,129 +455,41 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:18:21.3902657+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 2872878.4054542584,
-            "minimumBytesPerSecond": 1027213.1759807748,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 8.166375,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 8.166375,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 1.777796,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 1.777796,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.9067691+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a428f9c97239b48ec7a904ef9cf1ef1f2e76ca1c7652e05187361c8de88a2f26",
-      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 436ms 380KB/s \u53EF\u7528",
-      "uriAvailable": true,
-      "v2rayNAvailable": false,
-      "country": "US",
-      "medianLatencyMs": 435.97385,
-      "medianBytesPerSecond": 380358.93085991003,
-      "finalRecheckAt": "2026-12-13T13:22:43.6815369+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.895671+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.895671+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 435.97385,
-            "p90Ms": 2631.4865,
-            "jitterMs": 885.2626731470195
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:18:51.616468+00:00",
+          "checkedAt": "2026-12-13T14:47:35.5251585+00:00",
           "metrics": {
             "sampleCount": 3,
             "validSampleCount": 3,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 380358.93085991003,
-            "minimumBytesPerSecond": 160923.73681987383,
-            "speedIsLowerBound": false,
+            "medianBytesPerSecond": 969775.4530235825,
+            "minimumBytesPerSecond": 231837.58586943112,
+            "speedIsLowerBound": true,
             "samples": [
               {
-                "Bytes": 1609399,
-                "Seconds": 10.0010044,
+                "Bytes": 2317642,
+                "Seconds": 9.9968346,
                 "Valid": true,
                 "TerminationReason": "window",
-                "TransferSeconds": 10.0010044,
+                "TransferSeconds": 9.9968346,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
-                "Bytes": 3821203,
-                "Seconds": 10.001141,
+                "Bytes": 8388608,
+                "Seconds": 8.6500519,
                 "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.001141,
+                "TerminationReason": "complete",
+                "TransferSeconds": 8.6500519,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
-                "Bytes": 3804837,
-                "Seconds": 10.0032803,
+                "Bytes": 8388608,
+                "Seconds": 1,
                 "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.0032803,
+                "TerminationReason": "complete",
+                "TransferSeconds": 0.8244037,
                 "ServiceId": "cloudflare",
-                "IsLowerBound": false
+                "IsLowerBound": true
               }
             ]
           },
@@ -1282,7 +499,7 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.6815369+00:00",
+          "checkedAt": "2026-12-13T15:00:12.4817057+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1294,21 +511,21 @@
       ]
     },
     {
-      "id": "1dcdf5b73e38cdcf6d433abfa063471ef6e6615a03456ad80187d209d1834206",
-      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 632ms 3.1MB/s \u53EF\u7528",
+      "id": "bc95914a93587a41d09c5936493f3331ac6d64de9619b38c237ce5365438b5c8",
+      "name": "\uD83C\uDDF9\uD83C\uDDFC\u53F0\u6E7E 139ms 395KB/s \u7A33\u5B9A",
       "uriAvailable": true,
-      "v2rayNAvailable": false,
-      "country": "SG",
-      "medianLatencyMs": 632.3229,
-      "medianBytesPerSecond": 3052689.835956291,
-      "finalRecheckAt": "2026-12-13T13:22:43.9112697+00:00",
+      "v2rayNAvailable": true,
+      "country": "TW",
+      "medianLatencyMs": 138.61605,
+      "medianBytesPerSecond": 395417.2335961861,
+      "finalRecheckAt": "2026-12-13T15:00:12.7224771+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:20:10.8748268+00:00",
+          "checkedAt": "2026-12-13T14:48:47.6807239+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1321,13 +538,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:20:10.8748268+00:00",
+          "checkedAt": "2026-12-13T14:48:47.6807239+00:00",
           "metrics": {
             "sampleCount": 6,
             "successCount": 6,
-            "medianMs": 632.3229,
-            "p90Ms": 6156.4182,
-            "jitterMs": 2110.2285733665703
+            "medianMs": 138.61605,
+            "p90Ms": 1025.3185,
+            "jitterMs": 350.93199958445257
           },
           "reasonCode": null
         },
@@ -1335,30 +552,127 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:22:34.7462276+00:00",
+          "checkedAt": "2026-12-13T14:50:23.0055335+00:00",
+          "metrics": {
+            "sampleCount": 3,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 395417.2335961861,
+            "minimumBytesPerSecond": 320892.37491605757,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 3949093,
+                "Seconds": 9.999362,
+                "Valid": false,
+                "TerminationReason": "request-timeout",
+                "TransferSeconds": 9.999362,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 4699630,
+                "Seconds": 10.0004449,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0004449,
+                "ServiceId": "ovh-singapore",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3208686,
+                "Seconds": 9.9992591,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9992591,
+                "ServiceId": "ovh-singapore",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:12.7224771+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "c8f4d3fb849f3380d446b7c1307ffc36137a863cc59ef176cbce81ab095d1172",
+      "name": "\uD83C\uDDEA\uD83C\uDDF8\u897F\u73ED\u7259 917ms 877KB/s \u53EF\u7528",
+      "uriAvailable": false,
+      "v2rayNAvailable": false,
+      "country": "ES",
+      "medianLatencyMs": 917.4834000000001,
+      "medianBytesPerSecond": 877167.3505299325,
+      "finalRecheckAt": "2026-12-13T15:00:12.9463195+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:55:53.8736295+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:55:53.8736295+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 917.4834000000001,
+            "p90Ms": 2476.6571,
+            "jitterMs": 757.1625619211294
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:58:09.94093+00:00",
           "metrics": {
             "sampleCount": 2,
             "validSampleCount": 2,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 3052689.835956291,
-            "minimumBytesPerSecond": 1200817.590433527,
+            "medianBytesPerSecond": 877167.3505299325,
+            "minimumBytesPerSecond": 874591.9935175619,
             "speedIsLowerBound": false,
             "samples": [
               {
                 "Bytes": 8388608,
-                "Seconds": 6.9857471,
+                "Seconds": 9.535297,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 6.9857471,
+                "TransferSeconds": 9.535297,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
                 "Bytes": 8388608,
-                "Seconds": 1.7103684,
+                "Seconds": 9.591453,
                 "Valid": true,
                 "TerminationReason": "complete",
-                "TransferSeconds": 1.7103684,
+                "TransferSeconds": 9.591453,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               }
@@ -1370,7 +684,7 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.9112697+00:00",
+          "checkedAt": "2026-12-13T15:00:12.9463195+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1383,20 +697,20 @@
     },
     {
       "id": "12c487634ea52b55900a6a5ae52a9ab339a4b3c62e707fe23a16a141b264e52c",
-      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 414ms 2.2MB/s \u9AD8\u901F",
+      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 415ms 1.1MB/s \u53EF\u7528",
       "uriAvailable": true,
       "v2rayNAvailable": true,
       "country": "SG",
-      "medianLatencyMs": 413.86965,
-      "medianBytesPerSecond": 2151712.6708342014,
-      "finalRecheckAt": "2026-12-13T13:22:43.906519+00:00",
+      "medianLatencyMs": 415.10875,
+      "medianBytesPerSecond": 1115152.2331697799,
+      "finalRecheckAt": "2026-12-13T15:00:14.4261085+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:19:16.7745865+00:00",
+          "checkedAt": "2026-12-13T14:33:32.359448+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1409,13 +723,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:19:16.7745865+00:00",
+          "checkedAt": "2026-12-13T14:33:32.359448+00:00",
           "metrics": {
             "sampleCount": 6,
             "successCount": 6,
-            "medianMs": 413.86965,
-            "p90Ms": 3986.23,
-            "jitterMs": 1575.5945755535356
+            "medianMs": 415.10875,
+            "p90Ms": 2919.8295,
+            "jitterMs": 1076.177602611946
           },
           "reasonCode": null
         },
@@ -1423,224 +737,39 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:22:26.0422276+00:00",
-          "metrics": {
-            "sampleCount": 2,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 2151712.6708342014,
-            "minimumBytesPerSecond": 1349407.7304777552,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 8388608,
-                "Seconds": 6.216511,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 6.216511,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 8388608,
-                "Seconds": 2.8397285,
-                "Valid": true,
-                "TerminationReason": "complete",
-                "TransferSeconds": 2.8397285,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.906519+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "a3c451c872e3e2771db78858720c3896134b50b60f7e9eb7663061fc65c4dbbc",
-      "name": "\uD83C\uDDF7\uD83C\uDDF4\u7F57\u9A6C\u5C3C\u4E9A 615ms 282KB/s \u53EF\u7528",
-      "uriAvailable": true,
-      "v2rayNAvailable": false,
-      "country": "RO",
-      "medianLatencyMs": 614.7136,
-      "medianBytesPerSecond": 281523.78972248384,
-      "finalRecheckAt": "2026-12-13T13:22:43.9112462+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.8957109+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.8957109+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 614.7136,
-            "p90Ms": 2966.7379,
-            "jitterMs": 1036.6866481761215
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:20:26.3196254+00:00",
-          "metrics": {
-            "sampleCount": 3,
-            "validSampleCount": 2,
-            "passingSampleCount": 2,
-            "medianBytesPerSecond": 281523.78972248384,
-            "minimumBytesPerSecond": 276658.82956764876,
-            "speedIsLowerBound": false,
-            "samples": [
-              {
-                "Bytes": 2989422,
-                "Seconds": 9.9971831,
-                "Valid": false,
-                "TerminationReason": "request-timeout",
-                "TransferSeconds": 9.9971831,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 2766318,
-                "Seconds": 9.999023,
-                "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 9.999023,
-                "ServiceId": "ovh-singapore",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 2864622,
-                "Seconds": 10.0025647,
-                "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.0025647,
-                "ServiceId": "ovh-singapore",
-                "IsLowerBound": false
-              }
-            ]
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:22:43.9112462+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        }
-      ]
-    },
-    {
-      "id": "cb9b88fedab117dd2423b343f41fec1518cd16bae4187442c68ad59b6baa211d",
-      "name": "\uD83C\uDDF9\uD83C\uDDFC\u53F0\u6E7E 655ms 261KB/s \u53EF\u7528",
-      "uriAvailable": true,
-      "v2rayNAvailable": true,
-      "country": "TW",
-      "medianLatencyMs": 654.9388,
-      "medianBytesPerSecond": 260840.58173257203,
-      "finalRecheckAt": "2026-12-13T13:22:46.69546+00:00",
-      "isAllRoundExcellent": false,
-      "probes": [
-        {
-          "probeId": "basic",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.8754838+00:00",
-          "metrics": {
-            "fastFailCandidate": false,
-            "targetsRequired": 2,
-            "targetsPassed": 2,
-            "attemptSuccessRate": 1
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "web",
-          "status": 0,
-          "scope": 0,
-          "checkedAt": "2026-12-13T13:17:36.8754838+00:00",
-          "metrics": {
-            "sampleCount": 6,
-            "successCount": 6,
-            "medianMs": 654.9388,
-            "p90Ms": 4585.8317,
-            "jitterMs": 1729.6272747250152
-          },
-          "reasonCode": null
-        },
-        {
-          "probeId": "download",
-          "status": 0,
-          "scope": 3,
-          "checkedAt": "2026-12-13T13:21:16.567356+00:00",
+          "checkedAt": "2026-12-13T14:36:01.8953328+00:00",
           "metrics": {
             "sampleCount": 3,
             "validSampleCount": 3,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 260840.58173257203,
-            "minimumBytesPerSecond": 164171.20385058023,
+            "medianBytesPerSecond": 1115152.2331697799,
+            "minimumBytesPerSecond": 222834.55289293747,
             "speedIsLowerBound": false,
             "samples": [
               {
-                "Bytes": 1642140,
-                "Seconds": 10.0026068,
+                "Bytes": 2228800,
+                "Seconds": 10.0020395,
                 "Valid": true,
                 "TerminationReason": "window",
-                "TransferSeconds": 10.0026068,
+                "TransferSeconds": 10.0020395,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
-                "Bytes": 3014620,
-                "Seconds": 10.0005019,
+                "Bytes": 8388608,
+                "Seconds": 7.5223882,
                 "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.0005019,
+                "TerminationReason": "complete",
+                "TransferSeconds": 7.5223882,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
-                "Bytes": 2608640,
-                "Seconds": 10.0008978,
+                "Bytes": 8388608,
+                "Seconds": 4.0541816,
                 "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.0008978,
+                "TerminationReason": "complete",
+                "TransferSeconds": 4.0541816,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               }
@@ -1652,7 +781,7 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:46.69546+00:00",
+          "checkedAt": "2026-12-13T15:00:14.4261085+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1664,21 +793,822 @@
       ]
     },
     {
-      "id": "a560f10030c02cae5d0aa8575c9dba75295d1e7d8c8420f6f9ece5ce7c93999c",
-      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 905ms 274KB/s \u53EF\u7528",
+      "id": "c8fc582a6658d939f08f10b188b05f06979896076973a40808dd516f8a878b4c",
+      "name": "\uD83C\uDDEE\uD83C\uDDF9\u610F\u5927\u5229 714ms 1.2MB/s \u53EF\u7528",
       "uriAvailable": true,
-      "v2rayNAvailable": false,
-      "country": "US",
-      "medianLatencyMs": 905.3764,
-      "medianBytesPerSecond": 273994.9553864186,
-      "finalRecheckAt": "2026-12-13T13:22:46.7921408+00:00",
+      "v2rayNAvailable": true,
+      "country": "IT",
+      "medianLatencyMs": 714.42165,
+      "medianBytesPerSecond": 1245767.8073783526,
+      "finalRecheckAt": "2026-12-13T15:00:15.4396134+00:00",
       "isAllRoundExcellent": false,
       "probes": [
         {
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.1117358+00:00",
+          "checkedAt": "2026-12-13T14:55:49.8527438+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:55:49.8527438+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 714.42165,
+            "p90Ms": 2958.9807,
+            "jitterMs": 924.9669865283157
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:57:30.7927541+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 1245767.8073783526,
+            "minimumBytesPerSecond": 987067.4007917077,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 8388608,
+                "Seconds": 8.4985159,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 8.4985159,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 8388608,
+                "Seconds": 5.5757961,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 5.5757961,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:15.4396134+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "bd1141854ee311d20656431a3bac3c5c8a20b38650de499af9e4fa1c1a2bbc76",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 699ms 844KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "US",
+      "medianLatencyMs": 698.6289999999999,
+      "medianBytesPerSecond": 844013.1782580095,
+      "finalRecheckAt": "2026-12-13T15:00:14.4666114+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:51:18.427189+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:51:18.427189+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 698.6289999999999,
+            "p90Ms": 2565.575,
+            "jitterMs": 857.2074220887043
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:53:04.6651255+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 844013.1782580095,
+            "minimumBytesPerSecond": 699876.0678187036,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 6999654,
+                "Seconds": 10.0012764,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0012764,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 8388608,
+                "Seconds": 8.4892026,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 8.4892026,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:14.4666114+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "aa0fb184dac28996b4b55568ac9d2f62da8f48f63a32a25a3d762ad6916b9bb9",
+      "name": "\uD83C\uDDEE\uD83C\uDDF9\u610F\u5927\u5229 399ms 1.4MB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "IT",
+      "medianLatencyMs": 399.49385,
+      "medianBytesPerSecond": 1443773.8421567022,
+      "finalRecheckAt": "2026-12-13T15:00:17.9711106+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:33:41.9268926+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:33:41.9268926+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 399.49385,
+            "p90Ms": 3156.1087,
+            "jitterMs": 1032.3536669533537
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:36:14.5854063+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 1443773.8421567022,
+            "minimumBytesPerSecond": 1026258.6082854784,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 8388608,
+                "Seconds": 8.1739709,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 8.1739709,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 8388608,
+                "Seconds": 4.5068808,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 4.5068808,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:17.9711106+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "c5c48d2432ca63bc5631d733ac93331f9ab1ee736d70cbf12abfa901ba40987d",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 191ms 356KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "US",
+      "medianLatencyMs": 190.6661,
+      "medianBytesPerSecond": 356237.3468907351,
+      "finalRecheckAt": "2026-12-13T15:00:12.9546851+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:54:40.0037214+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:54:40.0037214+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 190.6661,
+            "p90Ms": 1905.2807,
+            "jitterMs": 649.8417439716965
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:56:06.6872223+00:00",
+          "metrics": {
+            "sampleCount": 3,
+            "validSampleCount": 3,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 356237.3468907351,
+            "minimumBytesPerSecond": 38420.79976118711,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 384213,
+                "Seconds": 10.0001302,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0001302,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3562853,
+                "Seconds": 10.0013461,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0013461,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3799844,
+                "Seconds": 9.9986582,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9986582,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:12.9546851+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "b00985fa95217903c7e5310b33a6084d83c863f46dd2d5e86acfea285285b7c0",
+      "name": "\uD83C\uDDE9\uD83C\uDDEA\u5FB7\u56FD 485ms 2.6MB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "DE",
+      "medianLatencyMs": 485.47565,
+      "medianBytesPerSecond": 2640564.4369827807,
+      "finalRecheckAt": "2026-12-13T15:00:17.0992366+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:40:39.1054869+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:40:39.1054869+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 485.47565,
+            "p90Ms": 3803.6767,
+            "jitterMs": 1252.0808489478993
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:42:09.5260604+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 2640564.4369827807,
+            "minimumBytesPerSecond": 1244753.897657336,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 8388608,
+                "Seconds": 6.7391699,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 6.7391699,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 8388608,
+                "Seconds": 2.0782529,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 2.0782529,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:17.0992366+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "bd477a0c86141f370e40f57f77e02982a1cbbb7f3259e22d0d01f3c26a76a586",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 648ms 1.7MB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "US",
+      "medianLatencyMs": 647.7387,
+      "medianBytesPerSecond": 1676126.5657436121,
+      "finalRecheckAt": "2026-12-13T15:00:19.3444584+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:49:23.96917+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:49:23.96917+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 647.7387,
+            "p90Ms": 3546.1654,
+            "jitterMs": 1162.0093601608646
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:51:28.3370159+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 1676126.5657436121,
+            "minimumBytesPerSecond": 1284246.8367035454,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 8388608,
+                "Seconds": 6.5319281,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 6.5319281,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 8388608,
+                "Seconds": 4.0563745,
+                "Valid": true,
+                "TerminationReason": "complete",
+                "TransferSeconds": 4.0563745,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:19.3444584+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "d58650a39a1f8e0561cef007c71fe8d294df118f615225d376e8eaa7245123c1",
+      "name": "\uD83C\uDDEA\uD83C\uDDF8\u897F\u73ED\u7259 493ms 453KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "ES",
+      "medianLatencyMs": 492.77955,
+      "medianBytesPerSecond": 453264.3317344473,
+      "finalRecheckAt": "2026-12-13T15:00:20.2876981+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:56:37.1568485+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:56:37.1568485+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 492.77955,
+            "p90Ms": 3433.282,
+            "jitterMs": 1373.4972759678817
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:59:09.9648634+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 453264.3317344473,
+            "minimumBytesPerSecond": 324810.0548131925,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 5816842,
+                "Seconds": 9.9994085,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9994085,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3247781,
+                "Seconds": 9.9990162,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9990162,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:20.2876981+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "c53ccf9424f55b693ebc087b97a3492b31077fddbf940fe537a7f9a55f12d049",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 873ms 301KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": false,
+      "country": "US",
+      "medianLatencyMs": 872.706,
+      "medianBytesPerSecond": 300763.21478150564,
+      "finalRecheckAt": "2026-12-13T15:00:22.1199394+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:54:29.6694264+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:54:29.6694264+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 872.706,
+            "p90Ms": 3044.7362,
+            "jitterMs": 942.9566521442196
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:55:36.6840997+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 300763.21478150564,
+            "minimumBytesPerSecond": 296899.00643578294,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 2969856,
+                "Seconds": 10.0029166,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0029166,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3046207,
+                "Seconds": 9.9997793,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9997793,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:22.1199394+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "1dcdf5b73e38cdcf6d433abfa063471ef6e6615a03456ad80187d209d1834206",
+      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 418ms 492KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": false,
+      "country": "SG",
+      "medianLatencyMs": 417.97865,
+      "medianBytesPerSecond": 491785.96889622917,
+      "finalRecheckAt": "2026-12-13T15:00:22.3867182+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:33:32.3435178+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:33:32.3435178+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 417.97865,
+            "p90Ms": 3921.1933,
+            "jitterMs": 1555.5530110320396
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:37:55.2996634+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 491785.96889622917,
+            "minimumBytesPerSecond": 476764.3339910398,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 5066990,
+                "Seconds": 9.9978571,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 9.9978571,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 4767717,
+                "Seconds": 10.0001545,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0001545,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:22.3867182+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "9d3169a2d472a35675c04c6b0d7c09e7e88c22c4fbcdb8b2f87600d9cb5fada0",
+      "name": "\uD83C\uDDF8\uD83C\uDDEC\u65B0\u52A0\u5761 436ms 763KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": true,
+      "country": "SG",
+      "medianLatencyMs": 436.326,
+      "medianBytesPerSecond": 762527.4545658608,
+      "finalRecheckAt": "2026-12-13T15:00:22.4837975+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:40:55.2740315+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
@@ -1691,13 +1621,13 @@
           "probeId": "web",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:17:37.1117358+00:00",
+          "checkedAt": "2026-12-13T14:40:55.2740315+00:00",
           "metrics": {
             "sampleCount": 7,
             "successCount": 6,
-            "medianMs": 905.3764,
-            "p90Ms": 5341.057,
-            "jitterMs": 1986.0712361249941
+            "medianMs": 436.326,
+            "p90Ms": 5000.2304,
+            "jitterMs": 1723.2736589212936
           },
           "reasonCode": null
         },
@@ -1705,39 +1635,30 @@
           "probeId": "download",
           "status": 0,
           "scope": 3,
-          "checkedAt": "2026-12-13T13:19:56.0826098+00:00",
+          "checkedAt": "2026-12-13T14:43:08.8661003+00:00",
           "metrics": {
-            "sampleCount": 3,
-            "validSampleCount": 3,
+            "sampleCount": 2,
+            "validSampleCount": 2,
             "passingSampleCount": 2,
-            "medianBytesPerSecond": 273994.9553864186,
-            "minimumBytesPerSecond": 221929.98295213148,
+            "medianBytesPerSecond": 762527.4545658608,
+            "minimumBytesPerSecond": 624178.8169348746,
             "speedIsLowerBound": false,
             "samples": [
               {
-                "Bytes": 2219356,
-                "Seconds": 10.0002531,
+                "Bytes": 6242772,
+                "Seconds": 10.0015762,
                 "Valid": true,
                 "TerminationReason": "window",
-                "TransferSeconds": 10.0002531,
+                "TransferSeconds": 10.0015762,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               },
               {
-                "Bytes": 2739877,
-                "Seconds": 9.9997352,
+                "Bytes": 8388608,
+                "Seconds": 9.3116113,
                 "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 9.9997352,
-                "ServiceId": "cloudflare",
-                "IsLowerBound": false
-              },
-              {
-                "Bytes": 2760010,
-                "Seconds": 10.0054533,
-                "Valid": true,
-                "TerminationReason": "window",
-                "TransferSeconds": 10.0054533,
+                "TerminationReason": "complete",
+                "TransferSeconds": 9.3116113,
                 "ServiceId": "cloudflare",
                 "IsLowerBound": false
               }
@@ -1749,7 +1670,183 @@
           "probeId": "basic",
           "status": 0,
           "scope": 0,
-          "checkedAt": "2026-12-13T13:22:46.7921408+00:00",
+          "checkedAt": "2026-12-13T15:00:22.4837975+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "cbb1d40073abf2e35e0135260016a86d8befe4fd7856534626d7f32127108e87",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 243ms 306KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": false,
+      "country": "US",
+      "medianLatencyMs": 243.0636,
+      "medianBytesPerSecond": 305926.14196914877,
+      "finalRecheckAt": "2026-12-13T15:00:22.479221+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:57:16.3388769+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:57:16.3388769+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 243.0636,
+            "p90Ms": 4866.2389,
+            "jitterMs": 1693.571573876942
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:59:29.9723373+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 305926.14196914877,
+            "minimumBytesPerSecond": 290377.53132336854,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 2904302,
+                "Seconds": 10.0018138,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0018138,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 3215013,
+                "Seconds": 10.0008258,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0008258,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:22.479221+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        }
+      ]
+    },
+    {
+      "id": "bba105fe2a636b7b2c495555fefa83bb938c8ad988b7af9e6962cd9fa01aefa3",
+      "name": "\uD83C\uDDFA\uD83C\uDDF8\u7F8E\u56FD 272ms 292KB/s \u53EF\u7528",
+      "uriAvailable": true,
+      "v2rayNAvailable": false,
+      "country": "US",
+      "medianLatencyMs": 272.49225,
+      "medianBytesPerSecond": 292007.6335531756,
+      "finalRecheckAt": "2026-12-13T15:00:22.6007937+00:00",
+      "isAllRoundExcellent": false,
+      "probes": [
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:49:43.0811177+00:00",
+          "metrics": {
+            "fastFailCandidate": false,
+            "targetsRequired": 2,
+            "targetsPassed": 2,
+            "attemptSuccessRate": 1
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "web",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T14:49:43.0811177+00:00",
+          "metrics": {
+            "sampleCount": 6,
+            "successCount": 6,
+            "medianMs": 272.49225,
+            "p90Ms": 5079.9321,
+            "jitterMs": 1759.055617314156
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "download",
+          "status": 0,
+          "scope": 3,
+          "checkedAt": "2026-12-13T14:51:58.3636422+00:00",
+          "metrics": {
+            "sampleCount": 2,
+            "validSampleCount": 2,
+            "passingSampleCount": 2,
+            "medianBytesPerSecond": 292007.6335531756,
+            "minimumBytesPerSecond": 279293.12682225235,
+            "speedIsLowerBound": false,
+            "samples": [
+              {
+                "Bytes": 3047973,
+                "Seconds": 10.0024665,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0024665,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              },
+              {
+                "Bytes": 2793445,
+                "Seconds": 10.0018394,
+                "Valid": true,
+                "TerminationReason": "window",
+                "TransferSeconds": 10.0018394,
+                "ServiceId": "cloudflare",
+                "IsLowerBound": false
+              }
+            ]
+          },
+          "reasonCode": null
+        },
+        {
+          "probeId": "basic",
+          "status": 0,
+          "scope": 0,
+          "checkedAt": "2026-12-13T15:00:22.6007937+00:00",
           "metrics": {
             "fastFailCandidate": false,
             "targetsRequired": 2,
