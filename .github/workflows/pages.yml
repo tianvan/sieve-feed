@@ -13,6 +13,8 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-24.04
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -20,7 +22,65 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        id: upload
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: '.'
+      - name: Wait for the Pages artifact
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        timeout-minutes: 2
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+        with:
+          script: |
+            const { setTimeout: sleep } = require('node:timers/promises');
+            const artifactId = process.env.PAGES_ARTIFACT_ID;
+            const artifactName = process.env.PAGES_ARTIFACT_NAME;
+            if (!/^[1-9]\d*$/.test(artifactId ?? '')) {
+              throw new Error('Upload did not return a Pages artifact ID.');
+            }
+
+            // deploy-pages looks up the artifact in the Actions results service.
+            const token = process.env.ACTIONS_RUNTIME_TOKEN;
+            const resultsUrl = process.env.ACTIONS_RESULTS_URL;
+            if (!token || !resultsUrl) {
+              throw new Error('The runner did not provide Actions results credentials.');
+            }
+            const claims = JSON.parse(Buffer.from(token.split('.')[1], 'base64url'));
+            const scope = claims.scp?.split(' ').find(value => value.startsWith('Actions.Results:'));
+            const [, workflowRunBackendId, workflowJobRunBackendId] = scope?.split(':') ?? [];
+            if (!workflowRunBackendId || !workflowJobRunBackendId) {
+              throw new Error('The runner token has no Actions results scope.');
+            }
+            const url = new URL('/twirp/github.actions.results.api.v1.ArtifactService/ListArtifacts', resultsUrl);
+
+            // A finalized upload can take time to appear in the listing.
+            for (const delay of [0, 1, 2, 4, 8, 15, 30]) {
+              if (delay) {
+                core.info(`Waiting ${delay}s for Pages artifact ${artifactId} to become visible.`);
+                await sleep(delay * 1000);
+              }
+              const response = await fetch(url, {
+                method: 'POST',
+                headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
+                body: JSON.stringify({ workflowRunBackendId, workflowJobRunBackendId }),
+                signal: AbortSignal.timeout(10_000),
+              });
+              if (!response.ok) {
+                throw new Error(`Listing Actions artifacts failed with HTTP ${response.status}.`);
+              }
+              const { artifacts = [] } = await response.json();
+              const matching = artifacts.filter(artifact => artifact.name === artifactName);
+              if (matching.length > 1) {
+                throw new Error(`More than one artifact is named ${artifactName}.`);
+              }
+              if (String(matching[0]?.databaseId) === artifactId) {
+                core.info(`Pages artifact ${artifactId} is visible.`);
+                return;
+              }
+            }
+            throw new Error(`Pages artifact ${artifactId} did not become visible before the retry limit.`);
       - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
         id: deployment
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
