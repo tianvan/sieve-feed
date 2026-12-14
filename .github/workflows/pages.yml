@@ -53,6 +53,10 @@ jobs:
               throw new Error('The runner token has no Actions results scope.');
             }
             const url = new URL('/twirp/github.actions.results.api.v1.ArtifactService/ListArtifacts', resultsUrl);
+            const requestBody = JSON.stringify({
+              workflow_run_backend_id: workflowRunBackendId,
+              workflow_job_run_backend_id: workflowJobRunBackendId,
+            });
 
             // A finalized upload can take time to appear in the listing.
             for (const delay of [0, 1, 2, 4, 8, 15, 30]) {
@@ -63,7 +67,7 @@ jobs:
               const response = await fetch(url, {
                 method: 'POST',
                 headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
-                body: JSON.stringify({ workflowRunBackendId, workflowJobRunBackendId }),
+                body: requestBody,
                 signal: AbortSignal.timeout(10_000),
               });
               if (!response.ok) {
@@ -74,7 +78,8 @@ jobs:
               if (matching.length > 1) {
                 throw new Error(`More than one artifact is named ${artifactName}.`);
               }
-              if (String(matching[0]?.databaseId) === artifactId) {
+              const visibleId = matching[0]?.database_id ?? matching[0]?.databaseId;
+              if (String(visibleId) === artifactId) {
                 core.info(`Pages artifact ${artifactId} is visible.`);
                 return;
               }
