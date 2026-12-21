@@ -2,6 +2,39 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
+- username: "null"
+  password: None
+  tls: true
+  servername: 138.199.35.201
+  skip-cert-verify: true
+  name: "\U0001F1FA\U0001F1F8美国 175ms 4.6MB/s 全能"
+  type: http
+  server: 138.199.35.201
+  port: 9002
+- password: "null"
+  skip-cert-verify: true
+  servername: 193.176.84.35
+  tls: true
+  username: "null"
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 211ms 5.4MB/s 全能"
+  type: http
+  server: 193.176.84.35
+  port: 9002
+- password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1E9\U0001F1EA德国 187ms 4.8MB/s 全能"
+  type: http
+  server: 158.173.154.4
+  port: 9002
+- skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1E9\U0001F1EA德国 191ms 5.4MB/s 全能"
+  type: http
+  server: 158.173.154.5
+  port: 9002
 - alterId: 0
   cipher: auto
   servername: xmfhlpy.com
@@ -9,15 +42,33 @@ proxies:
   tls: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   network: tcp
-  name: "\U0001F1FA\U0001F1F8美国 500ms 4.7MB/s 全能"
+  name: "\U0001F1FA\U0001F1F8美国 230ms 4.1MB/s 全能"
   type: vmess
   server: 173.232.182.114
   port: 11371
-- password: None
-  skip-cert-verify: true
+- skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1E9\U0001F1EA德国 194ms 4.5MB/s 全能"
+  name: "\U0001F1E9\U0001F1EA德国 194ms 4.2MB/s 全能"
+  type: http
+  server: 158.173.154.1
+  port: 9002
+- password: "null"
+  skip-cert-verify: true
+  tls: true
+  username: "null"
+  udp: true
+  name: "\U0001F1E9\U0001F1EA德国 170ms 3.5MB/s 全能"
+  type: http
+  server: 158.173.154.1
+  port: 9002
+- password: "null"
+  skip-cert-verify: true
+  servername: 158.173.154.4
+  tls: true
+  udp: true
+  username: "null"
+  name: "\U0001F1E9\U0001F1EA德国 187ms 2.5MB/s 全能"
   type: http
   server: 158.173.154.4
   port: 9002
@@ -25,488 +76,572 @@ proxies:
   skip-cert-verify: true
   tls: true
   username: "null"
-  udp: true
-  name: "\U0001F1E9\U0001F1EA德国 205ms 4.4MB/s 全能"
+  name: "\U0001F1F3\U0001F1F1荷兰 222ms 4.4MB/s 全能"
   type: http
-  server: 158.173.154.1
+  server: 84.17.47.146
   port: 9002
-- skip-cert-verify: true
-  tls: true
-  udp: true
-  name: "\U0001F1E9\U0001F1EA德国 253ms 4.5MB/s 全能"
-  type: http
-  server: 158.173.154.1
-  port: 9002
-- skip-cert-verify: true
-  tls: true
-  udp: true
-  name: "\U0001F1E9\U0001F1EA德国 197ms 2MB/s 全能"
-  type: http
-  server: 158.173.154.5
-  port: 9002
-- skip-cert-verify: true
-  servername: 185.250.38.135
-  tls: true
-  udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 240ms 3MB/s 全能"
-  type: http
-  server: 185.250.38.135
-  port: 443
-- skip-cert-verify: true
-  tls: true
-  name: "\U0001F1FA\U0001F1F8美国 303ms 4.1MB/s 全能"
-  type: http
-  server: 172.64.68.89
-  port: 443
-- password: "null"
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: "null"
-  name: "\U0001F1F3\U0001F1F1荷兰 276ms 3.4MB/s 全能"
-  type: http
-  server: 84.17.47.148
-  port: 9002
-- skip-cert-verify: true
-  tls: true
-  udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 266ms 2.3MB/s 全能"
-  type: http
-  server: 154.26.139.24
-  port: 443
-- skip-cert-verify: true
-  tls: true
-  udp: true
-  name: "\U0001F1FA\U0001F1F8美国 247ms 5.1MB/s 稳定"
-  type: http
-  server: 172.64.69.89
-  port: 443
 - password: None
   skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1F3\U0001F1F1荷兰 267ms 4.8MB/s 稳定"
+  name: "\U0001F1F3\U0001F1F1荷兰 259ms 4.6MB/s 全能"
+  type: http
+  server: 84.17.47.149
+  port: 9002
+- skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1EC\U0001F1E7英国 266ms 4.8MB/s 全能"
+  type: http
+  server: 77.221.136.60
+  port: 8443
+- skip-cert-verify: true
+  servername: www.bing.com
+  tls: true
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 197ms 2.3MB/s 全能"
+  type: http
+  server: 193.176.84.22
+  port: 9002
+- password: "null"
+  skip-cert-verify: true
+  servername: 193.176.84.35
+  tls: true
+  username: "null"
+  udp: true
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 250ms 2.1MB/s 全能"
+  type: http
+  server: 193.176.84.35
+  port: 9002
+- alterId: 0
+  cipher: auto
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  name: "\U0001F1EA\U0001F1F8西班牙 303ms 3.8MB/s 全能"
+  type: vmess
+  server: 151.247.78.80
+  port: 1270
+- password: None
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1F3\U0001F1F1荷兰 297ms 4.4MB/s 全能"
   type: http
   server: 84.17.47.125
   port: 9002
-- password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  servername: twmoon1-cdn-route.couldflare-cdn.com
-  name: "\U0001F1F9\U0001F1FC台湾 114ms 454KB/s 稳定"
-  type: http
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  port: 1443
-- password: freeuser1
-  tls: true
-  username: freeuser1
-  name: "\U0001F1EB\U0001F1F7法国 141ms 415KB/s 稳定"
-  type: http
-  server: fr003.freeconnect.link
-  port: 9251
 - password: "null"
   skip-cert-verify: true
   tls: true
   username: "null"
   udp: true
-  name: "\U0001F1FA\U0001F1F8美国 338ms 5.3MB/s 高速"
+  name: "\U0001F1F3\U0001F1F1荷兰 252ms 3.9MB/s 全能"
   type: http
-  server: 172.64.69.89
-  port: 443
-- username: "null"
-  password: None
+  server: 84.17.47.146
+  port: 9002
+- skip-cert-verify: true
+  servername: www.bing.com
   tls: true
-  servername: 138.199.35.201
-  skip-cert-verify: true
-  name: "\U0001F1FA\U0001F1F8美国 195ms 793KB/s 稳定"
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 202ms 2.6MB/s 稳定"
   type: http
-  server: 138.199.35.201
+  server: 193.176.84.26
   port: 9002
 - password: "null"
   skip-cert-verify: true
   tls: true
   udp: true
   username: "null"
-  name: "\U0001F1E9\U0001F1EA德国 202ms 1.5MB/s 稳定"
+  name: "\U0001F1E9\U0001F1EA德国 156ms 1.2MB/s 稳定"
   type: http
   server: 213.109.163.119
   port: 443
-- tls: true
-  skip-cert-verify: true
-  name: "\U0001F1F8\U0001F1EC新加坡 287ms 5MB/s 可用"
+- skip-cert-verify: true
+  servername: 138.199.35.220
+  tls: true
+  udp: true
+  name: "\U0001F1FA\U0001F1F8美国 193ms 1.5MB/s 稳定"
   type: http
-  server: 154.26.138.236
-  port: 443
+  server: 138.199.35.220
+  port: 9002
 - password: freeuser1
   tls: true
   username: freeuser1
-  udp: true
-  servername: fr017.freeconnect.link
-  name: "\U0001F1EB\U0001F1F7法国 169ms 259KB/s 稳定"
+  name: "\U0001F1EB\U0001F1F7法国 177ms 526KB/s 稳定"
   type: http
-  server: fr017.freeconnect.link
+  server: fr003.freeconnect.link
   port: 9251
-- password: "null"
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  username: "null"
-  name: "\U0001F1FA\U0001F1F8美国 189ms 413KB/s 稳定"
-  type: http
-  server: 138.199.35.195
-  port: 9002
-- skip-cert-verify: true
-  servername: 172.64.68.89
-  tls: true
-  udp: true
-  name: "\U0001F1FA\U0001F1F8美国 651ms 4.3MB/s 稳定"
-  type: http
-  server: 172.64.68.89
-  port: 443
 - skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 232ms 4MB/s 稳定"
+  name: "\U0001F1FA\U0001F1F8美国 370ms 4.5MB/s 稳定"
   type: http
-  server: 154.26.138.253
+  server: 172.64.69.89
   port: 443
 - password: freeuser1
   servername: fr012.freeconnect.link
   tls: true
   udp: true
   username: freeuser1
-  name: "\U0001F1EB\U0001F1F7法国 187ms 323KB/s 稳定"
+  name: "\U0001F1EB\U0001F1F7法国 269ms 2MB/s 稳定"
   type: http
   server: fr012.freeconnect.link
   port: 9251
 - skip-cert-verify: true
+  servername: 185.250.38.135
   tls: true
   udp: true
-  name: "\U0001F1FA\U0001F1F8美国 213ms 754KB/s 稳定"
+  name: "\U0001F1F8\U0001F1EC新加坡 248ms 1.5MB/s 稳定"
   type: http
-  server: 138.199.35.206
-  port: 9002
-- skip-cert-verify: true
-  servername: 154.26.138.78
-  tls: true
-  name: "\U0001F1F8\U0001F1EC新加坡 609ms 4.2MB/s 高速"
-  type: http
-  server: 154.26.138.78
+  server: 185.250.38.135
   port: 443
-- skip-cert-verify: true
-  servername: 146.70.242.130
-  tls: true
-  udp: true
-  name: "\U0001F1F8\U0001F1EA瑞典 265ms 3.8MB/s 高速"
-  type: http
-  server: 146.70.242.130
-  port: 443
-- skip-cert-verify: true
-  tls: true
-  name: "\U0001F1F8\U0001F1EC新加坡 294ms 4.8MB/s 可用"
-  type: http
-  server: 154.26.139.24
-  port: 443
-- skip-cert-verify: true
-  tls: true
-  name: "\U0001F1F8\U0001F1EC新加坡 267ms 3.5MB/s 可用"
-  type: http
-  server: 154.26.138.253
-  port: 443
-- skip-cert-verify: true
-  servername: 154.26.138.233
-  tls: true
-  name: "\U0001F1F8\U0001F1EC新加坡 271ms 4MB/s 可用"
-  type: http
-  server: 154.26.138.233
-  port: 443
-- skip-cert-verify: true
-  servername: www.bing.com
-  tls: true
-  name: "\U0001F1F7\U0001F1F4罗马尼亚 264ms 302KB/s 稳定"
-  type: http
-  server: 193.176.84.31
-  port: 9002
 - skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 267ms 4.5MB/s 可用"
+  name: "\U0001F1F8\U0001F1EC新加坡 283ms ≥5.7MB/s 高速"
   type: http
   server: 66.42.49.247
   port: 8443
 - skip-cert-verify: true
+  servername: 154.26.138.233
   tls: true
   udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 287ms 4.1MB/s 可用"
+  name: "\U0001F1F8\U0001F1EC新加坡 221ms 3.8MB/s 稳定"
+  type: http
+  server: 154.26.138.233
+  port: 443
+- password: freeuser1
+  servername: fr003.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
+  name: "\U0001F1EB\U0001F1F7法国 230ms 1.6MB/s 稳定"
+  type: http
+  server: fr003.freeconnect.link
+  port: 9251
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: "\U0001F1E9\U0001F1EA德国 383ms 732KB/s 稳定"
+  type: ss
+  server: 151.242.31.90
+  port: 19999
+- skip-cert-verify: true
+  servername: 172.64.68.89
+  tls: true
+  udp: true
+  name: "\U0001F1FA\U0001F1F8美国 367ms 4.6MB/s 可用"
+  type: http
+  server: 172.64.68.89
+  port: 443
+- skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1FA\U0001F1F8美国 255ms 1.5MB/s 稳定"
+  type: http
+  server: 138.199.35.206
+  port: 9002
+- skip-cert-verify: true
+  servername: 154.26.138.233
+  tls: true
+  name: "\U0001F1F8\U0001F1EC新加坡 348ms ≥5.3MB/s 可用"
+  type: http
+  server: 154.26.138.233
+  port: 443
+- skip-cert-verify: true
+  tls: true
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 223ms 358KB/s 稳定"
+  type: http
+  server: 193.176.84.34
+  port: 9002
+- password: "null"
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: "null"
+  name: "\U0001F1F3\U0001F1F1荷兰 360ms 1.6MB/s 稳定"
+  type: http
+  server: 84.17.47.148
+  port: 9002
+- tls: true
+  skip-cert-verify: true
+  name: "\U0001F1F8\U0001F1EC新加坡 284ms 4.2MB/s 高速"
+  type: http
+  server: 194.233.73.140
+  port: 443
+- tls: true
+  skip-cert-verify: true
+  name: "\U0001F1F8\U0001F1EC新加坡 437ms 3.6MB/s 可用"
+  type: http
+  server: 154.26.138.236
+  port: 443
+- password: "null"
+  skip-cert-verify: true
+  tls: true
+  username: "null"
+  udp: true
+  name: "\U0001F1FA\U0001F1F8美国 663ms 2.3MB/s 高速"
+  type: http
+  server: 172.64.69.89
+  port: 443
+- password: freeuser1
+  servername: fr007.freeconnect.link
+  tls: true
+  udp: true
+  username: freeuser1
+  name: "\U0001F1EB\U0001F1F7法国 278ms 1.9MB/s 稳定"
+  type: http
+  server: fr007.freeconnect.link
+  port: 9251
+- password: "null"
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  username: "null"
+  name: "\U0001F1FA\U0001F1F8美国 201ms 971KB/s 稳定"
+  type: http
+  server: 138.199.35.195
+  port: 9002
+- skip-cert-verify: true
+  servername: www.bing.com
+  tls: true
+  name: "\U0001F1F7\U0001F1F4罗马尼亚 249ms 1.1MB/s 稳定"
+  type: http
+  server: 193.176.84.31
+  port: 9002
+- skip-cert-verify: true
+  servername: 154.26.138.78
+  tls: true
+  udp: true
+  name: "\U0001F1F8\U0001F1EC新加坡 382ms 1.7MB/s 可用"
+  type: http
+  server: 154.26.138.78
+  port: 443
+- skip-cert-verify: true
+  tls: true
+  name: "\U0001F1F8\U0001F1EC新加坡 272ms 3.5MB/s 可用"
+  type: http
+  server: 154.26.138.253
+  port: 443
+- skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1F1\U0001F1FBLV 362ms 1.8MB/s 可用"
+  type: http
+  server: 85.203.39.130
+  port: 443
+- skip-cert-verify: true
+  servername: 154.26.138.78
+  tls: true
+  name: "\U0001F1F8\U0001F1EC新加坡 270ms 2MB/s 高速"
+  type: http
+  server: 154.26.138.78
+  port: 443
+- skip-cert-verify: true
+  servername: 185.250.38.135
+  tls: true
+  name: "\U0001F1F8\U0001F1EC新加坡 346ms 1.9MB/s 可用"
+  type: http
+  server: 185.250.38.135
+  port: 443
+- skip-cert-verify: true
+  tls: true
+  udp: true
+  name: "\U0001F1F8\U0001F1EC新加坡 255ms 1MB/s 可用"
   type: http
   server: 154.26.138.236
   port: 443
 - skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 219ms 4.4MB/s 可用"
+  name: "\U0001F1EE\U0001F1F1以色列 294ms 1.1MB/s 可用"
   type: http
-  server: 154.26.139.27
-  port: 443
-- password: exaxgqkKkd0TAMrCxeonWg==
-  servername: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  udp: true
-  name: "\U0001F1F9\U0001F1FC台湾 656ms 2.9MB/s 高速"
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-- skip-cert-verify: true
-  servername: 154.26.138.78
-  tls: true
-  udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 277ms 3.8MB/s 高速"
-  type: http
-  server: 154.26.138.78
+  server: 62.90.77.30
   port: 443
 - skip-cert-verify: true
   tls: true
-  udp: true
-  name: "\U0001F1EC\U0001F1E7英国 257ms 3.6MB/s 高速"
+  name: "\U0001F1F8\U0001F1EC新加坡 233ms 261KB/s 稳定"
   type: http
-  server: 77.221.136.60
-  port: 8443
+  server: 154.26.139.24
+  port: 443
+- password: freeuser1
+  tls: true
+  username: freeuser1
+  udp: true
+  servername: fr017.freeconnect.link
+  name: "\U0001F1EB\U0001F1F7法国 306ms 2MB/s 高速"
+  type: http
+  server: fr017.freeconnect.link
+  port: 9251
 - skip-cert-verify: true
-  servername: 154.26.138.233
+  tls: true
+  name: "\U0001F1FA\U0001F1F8美国 294ms 1.7MB/s 可用"
+  type: http
+  server: 172.64.68.89
+  port: 443
+- skip-cert-verify: true
   tls: true
   udp: true
-  name: "\U0001F1F8\U0001F1EC新加坡 714ms 4.2MB/s 可用"
+  name: "\U0001F1F8\U0001F1EC新加坡 301ms 1.4MB/s 可用"
   type: http
-  server: 154.26.138.233
+  server: 154.26.138.253
   port: 443
-- skip-cert-verify: true
+- username: "null"
+  password: "null"
   tls: true
-  name: "\U0001F1F7\U0001F1F4罗马尼亚 234ms 608KB/s 可用"
-  type: http
-  server: 193.176.84.34
-  port: 9002
-- skip-cert-verify: true
-  servername: 185.250.38.135
-  tls: true
-  name: "\U0001F1F8\U0001F1EC新加坡 432ms 836KB/s 可用"
-  type: http
-  server: 185.250.38.135
-  port: 443
-- password: exaxgqkKkd0TAMrCxeonWg==
-  servername: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  name: "\U0001F1F9\U0001F1FC台湾 360ms 3.6MB/s 高速"
-  type: http
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-- password: "null"
   skip-cert-verify: true
-  servername: 193.176.84.35
-  tls: true
-  username: "null"
-  name: "\U0001F1F7\U0001F1F4罗马尼亚 221ms 331KB/s 可用"
+  name: "\U0001F1FA\U0001F1F8美国 411ms 359KB/s 可用"
   type: http
-  server: 193.176.84.35
-  port: 9002
+  server: 38.28.193.188
+  port: 443
+- tls: true
+  name: "\U0001F1FA\U0001F1F8美国 717ms 309KB/s 可用"
+  type: http
+  server: fan.226278.xyz
+  port: 443
 proxy-groups:
 - name: 综合推荐
   type: select
   proxies:
-  - "\U0001F1FA\U0001F1F8美国 500ms 4.7MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 194ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 205ms 4.4MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 253ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 197ms 2MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 240ms 3MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 303ms 4.1MB/s 全能"
-  - "\U0001F1F3\U0001F1F1荷兰 276ms 3.4MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 266ms 2.3MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 247ms 5.1MB/s 稳定"
-  - "\U0001F1F3\U0001F1F1荷兰 267ms 4.8MB/s 稳定"
-  - "\U0001F1F9\U0001F1FC台湾 114ms 454KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 141ms 415KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 338ms 5.3MB/s 高速"
-  - "\U0001F1FA\U0001F1F8美国 195ms 793KB/s 稳定"
-  - "\U0001F1E9\U0001F1EA德国 202ms 1.5MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 5MB/s 可用"
-  - "\U0001F1EB\U0001F1F7法国 169ms 259KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 189ms 413KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 651ms 4.3MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 232ms 4MB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 187ms 323KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 213ms 754KB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 609ms 4.2MB/s 高速"
-  - "\U0001F1F8\U0001F1EA瑞典 265ms 3.8MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 294ms 4.8MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 3.5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 271ms 4MB/s 可用"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 264ms 302KB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 4.5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 4.1MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 219ms 4.4MB/s 可用"
-  - "\U0001F1F9\U0001F1FC台湾 656ms 2.9MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 277ms 3.8MB/s 高速"
-  - "\U0001F1EC\U0001F1E7英国 257ms 3.6MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 714ms 4.2MB/s 可用"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 234ms 608KB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 432ms 836KB/s 可用"
-  - "\U0001F1F9\U0001F1FC台湾 360ms 3.6MB/s 高速"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 221ms 331KB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 175ms 4.6MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 211ms 5.4MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 187ms 4.8MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 191ms 5.4MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 230ms 4.1MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 194ms 4.2MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 170ms 3.5MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 187ms 2.5MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 222ms 4.4MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 259ms 4.6MB/s 全能"
+  - "\U0001F1EC\U0001F1E7英国 266ms 4.8MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 197ms 2.3MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 250ms 2.1MB/s 全能"
+  - "\U0001F1EA\U0001F1F8西班牙 303ms 3.8MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 297ms 4.4MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 252ms 3.9MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 202ms 2.6MB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 156ms 1.2MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 193ms 1.5MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 177ms 526KB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 370ms 4.5MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 269ms 2MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 248ms 1.5MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 283ms ≥5.7MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 221ms 3.8MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 230ms 1.6MB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 383ms 732KB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 367ms 4.6MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 255ms 1.5MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 348ms ≥5.3MB/s 可用"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 223ms 358KB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 360ms 1.6MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 284ms 4.2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 437ms 3.6MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 663ms 2.3MB/s 高速"
+  - "\U0001F1EB\U0001F1F7法国 278ms 1.9MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 201ms 971KB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 249ms 1.1MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 382ms 1.7MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 272ms 3.5MB/s 可用"
+  - "\U0001F1F1\U0001F1FBLV 362ms 1.8MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 270ms 2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 346ms 1.9MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 255ms 1MB/s 可用"
+  - "\U0001F1EE\U0001F1F1以色列 294ms 1.1MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 233ms 261KB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 306ms 2MB/s 高速"
+  - "\U0001F1FA\U0001F1F8美国 294ms 1.7MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 301ms 1.4MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 411ms 359KB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 717ms 309KB/s 可用"
 - name: 网页
   type: select
   proxies:
-  - "\U0001F1F9\U0001F1FC台湾 114ms 454KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 141ms 415KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 169ms 259KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 500ms 4.7MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 195ms 793KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 189ms 413KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 187ms 323KB/s 稳定"
-  - "\U0001F1E9\U0001F1EA德国 202ms 1.5MB/s 稳定"
-  - "\U0001F1E9\U0001F1EA德国 197ms 2MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 194ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 205ms 4.4MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 213ms 754KB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 240ms 3MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 247ms 5.1MB/s 稳定"
-  - "\U0001F1F3\U0001F1F1荷兰 276ms 3.4MB/s 全能"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 264ms 302KB/s 稳定"
-  - "\U0001F1E9\U0001F1EA德国 253ms 4.5MB/s 全能"
-  - "\U0001F1F3\U0001F1F1荷兰 267ms 4.8MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 232ms 4MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 266ms 2.3MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 303ms 4.1MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 651ms 4.3MB/s 稳定"
-  - "\U0001F1F8\U0001F1EA瑞典 265ms 3.8MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 3.5MB/s 可用"
-  - "\U0001F1FA\U0001F1F8美国 338ms 5.3MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 609ms 4.2MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 271ms 4MB/s 可用"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 234ms 608KB/s 可用"
-  - "\U0001F1F9\U0001F1FC台湾 656ms 2.9MB/s 高速"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 221ms 331KB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 432ms 836KB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 4.1MB/s 可用"
-  - "\U0001F1EC\U0001F1E7英国 257ms 3.6MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 277ms 3.8MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 294ms 4.8MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 4.5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 219ms 4.4MB/s 可用"
-  - "\U0001F1F9\U0001F1FC台湾 360ms 3.6MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 714ms 4.2MB/s 可用"
+  - "\U0001F1E9\U0001F1EA德国 156ms 1.2MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 175ms 4.6MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 170ms 3.5MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 230ms 4.1MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 187ms 2.5MB/s 全能"
+  - "\U0001F1EB\U0001F1F7法国 177ms 526KB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 194ms 4.2MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 187ms 4.8MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 211ms 5.4MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 193ms 1.5MB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 202ms 2.6MB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 191ms 5.4MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 197ms 2.3MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 383ms 732KB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 248ms 1.5MB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 223ms 358KB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 222ms 4.4MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 250ms 2.1MB/s 全能"
+  - "\U0001F1EB\U0001F1F7法国 230ms 1.6MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 269ms 2MB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 259ms 4.6MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 255ms 1.5MB/s 稳定"
+  - "\U0001F1EC\U0001F1E7英国 266ms 4.8MB/s 全能"
+  - "\U0001F1EA\U0001F1F8西班牙 303ms 3.8MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 201ms 971KB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 252ms 3.9MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 360ms 1.6MB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 249ms 1.1MB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 297ms 4.4MB/s 全能"
+  - "\U0001F1F8\U0001F1EC新加坡 233ms 261KB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 221ms 3.8MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 370ms 4.5MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 278ms 1.9MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 255ms 1MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 382ms 1.7MB/s 可用"
+  - "\U0001F1EE\U0001F1F1以色列 294ms 1.1MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 663ms 2.3MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 437ms 3.6MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 283ms ≥5.7MB/s 高速"
+  - "\U0001F1FA\U0001F1F8美国 367ms 4.6MB/s 可用"
+  - "\U0001F1F1\U0001F1FBLV 362ms 1.8MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 284ms 4.2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 346ms 1.9MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 270ms 2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 348ms ≥5.3MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 301ms 1.4MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 272ms 3.5MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 411ms 359KB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 294ms 1.7MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 717ms 309KB/s 可用"
+  - "\U0001F1EB\U0001F1F7法国 306ms 2MB/s 高速"
 - name: 下载
   type: select
   proxies:
-  - "\U0001F1FA\U0001F1F8美国 338ms 5.3MB/s 高速"
-  - "\U0001F1FA\U0001F1F8美国 247ms 5.1MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 5MB/s 可用"
-  - "\U0001F1F3\U0001F1F1荷兰 267ms 4.8MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 294ms 4.8MB/s 可用"
-  - "\U0001F1FA\U0001F1F8美国 500ms 4.7MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 194ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 253ms 4.5MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 4.5MB/s 可用"
-  - "\U0001F1E9\U0001F1EA德国 205ms 4.4MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 219ms 4.4MB/s 可用"
-  - "\U0001F1FA\U0001F1F8美国 651ms 4.3MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 714ms 4.2MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 609ms 4.2MB/s 高速"
-  - "\U0001F1FA\U0001F1F8美国 303ms 4.1MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 4.1MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 232ms 4MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 271ms 4MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 277ms 3.8MB/s 高速"
-  - "\U0001F1F8\U0001F1EA瑞典 265ms 3.8MB/s 高速"
-  - "\U0001F1F9\U0001F1FC台湾 360ms 3.6MB/s 高速"
-  - "\U0001F1EC\U0001F1E7英国 257ms 3.6MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 3.5MB/s 可用"
-  - "\U0001F1F3\U0001F1F1荷兰 276ms 3.4MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 240ms 3MB/s 全能"
-  - "\U0001F1F9\U0001F1FC台湾 656ms 2.9MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 266ms 2.3MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 197ms 2MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 202ms 1.5MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 432ms 836KB/s 可用"
-  - "\U0001F1FA\U0001F1F8美国 195ms 793KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 213ms 754KB/s 稳定"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 234ms 608KB/s 可用"
-  - "\U0001F1F9\U0001F1FC台湾 114ms 454KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 141ms 415KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 189ms 413KB/s 稳定"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 221ms 331KB/s 可用"
-  - "\U0001F1EB\U0001F1F7法国 187ms 323KB/s 稳定"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 264ms 302KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 169ms 259KB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 283ms ≥5.7MB/s 高速"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 211ms 5.4MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 191ms 5.4MB/s 全能"
+  - "\U0001F1F8\U0001F1EC新加坡 348ms ≥5.3MB/s 可用"
+  - "\U0001F1E9\U0001F1EA德国 187ms 4.8MB/s 全能"
+  - "\U0001F1EC\U0001F1E7英国 266ms 4.8MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 367ms 4.6MB/s 可用"
+  - "\U0001F1F3\U0001F1F1荷兰 259ms 4.6MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 175ms 4.6MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 370ms 4.5MB/s 稳定"
+  - "\U0001F1F3\U0001F1F1荷兰 297ms 4.4MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 222ms 4.4MB/s 全能"
+  - "\U0001F1F8\U0001F1EC新加坡 284ms 4.2MB/s 高速"
+  - "\U0001F1E9\U0001F1EA德国 194ms 4.2MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 230ms 4.1MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 252ms 3.9MB/s 全能"
+  - "\U0001F1F8\U0001F1EC新加坡 221ms 3.8MB/s 稳定"
+  - "\U0001F1EA\U0001F1F8西班牙 303ms 3.8MB/s 全能"
+  - "\U0001F1F8\U0001F1EC新加坡 437ms 3.6MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 272ms 3.5MB/s 可用"
+  - "\U0001F1E9\U0001F1EA德国 170ms 3.5MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 202ms 2.6MB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 187ms 2.5MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 197ms 2.3MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 663ms 2.3MB/s 高速"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 250ms 2.1MB/s 全能"
+  - "\U0001F1EB\U0001F1F7法国 306ms 2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 270ms 2MB/s 高速"
+  - "\U0001F1EB\U0001F1F7法国 269ms 2MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 346ms 1.9MB/s 可用"
+  - "\U0001F1EB\U0001F1F7法国 278ms 1.9MB/s 稳定"
+  - "\U0001F1F1\U0001F1FBLV 362ms 1.8MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 382ms 1.7MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 294ms 1.7MB/s 可用"
+  - "\U0001F1F3\U0001F1F1荷兰 360ms 1.6MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 230ms 1.6MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 248ms 1.5MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 255ms 1.5MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 193ms 1.5MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 301ms 1.4MB/s 可用"
+  - "\U0001F1E9\U0001F1EA德国 156ms 1.2MB/s 稳定"
+  - "\U0001F1EE\U0001F1F1以色列 294ms 1.1MB/s 可用"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 249ms 1.1MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 255ms 1MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 201ms 971KB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 383ms 732KB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 177ms 526KB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 411ms 359KB/s 可用"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 223ms 358KB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 717ms 309KB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 233ms 261KB/s 稳定"
 - name: 地域-US
   type: select
   proxies:
-  - "\U0001F1FA\U0001F1F8美国 500ms 4.7MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 303ms 4.1MB/s 全能"
-  - "\U0001F1FA\U0001F1F8美国 247ms 5.1MB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 338ms 5.3MB/s 高速"
-  - "\U0001F1FA\U0001F1F8美国 195ms 793KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 189ms 413KB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 651ms 4.3MB/s 稳定"
-  - "\U0001F1FA\U0001F1F8美国 213ms 754KB/s 稳定"
-- name: 地域-DE
-  type: select
-  proxies:
-  - "\U0001F1E9\U0001F1EA德国 194ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 205ms 4.4MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 253ms 4.5MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 197ms 2MB/s 全能"
-  - "\U0001F1E9\U0001F1EA德国 202ms 1.5MB/s 稳定"
-- name: 地域-SG
-  type: select
-  proxies:
-  - "\U0001F1F8\U0001F1EC新加坡 240ms 3MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 266ms 2.3MB/s 全能"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 232ms 4MB/s 稳定"
-  - "\U0001F1F8\U0001F1EC新加坡 609ms 4.2MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 294ms 4.8MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 3.5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 271ms 4MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 267ms 4.5MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 287ms 4.1MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 219ms 4.4MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 277ms 3.8MB/s 高速"
-  - "\U0001F1F8\U0001F1EC新加坡 714ms 4.2MB/s 可用"
-  - "\U0001F1F8\U0001F1EC新加坡 432ms 836KB/s 可用"
-- name: 地域-NL
-  type: select
-  proxies:
-  - "\U0001F1F3\U0001F1F1荷兰 276ms 3.4MB/s 全能"
-  - "\U0001F1F3\U0001F1F1荷兰 267ms 4.8MB/s 稳定"
-- name: 地域-TW
-  type: select
-  proxies:
-  - "\U0001F1F9\U0001F1FC台湾 114ms 454KB/s 稳定"
-  - "\U0001F1F9\U0001F1FC台湾 656ms 2.9MB/s 高速"
-  - "\U0001F1F9\U0001F1FC台湾 360ms 3.6MB/s 高速"
-- name: 地域-FR
-  type: select
-  proxies:
-  - "\U0001F1EB\U0001F1F7法国 141ms 415KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 169ms 259KB/s 稳定"
-  - "\U0001F1EB\U0001F1F7法国 187ms 323KB/s 稳定"
-- name: 地域-SE
-  type: select
-  proxies:
-  - "\U0001F1F8\U0001F1EA瑞典 265ms 3.8MB/s 高速"
+  - "\U0001F1FA\U0001F1F8美国 175ms 4.6MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 230ms 4.1MB/s 全能"
+  - "\U0001F1FA\U0001F1F8美国 193ms 1.5MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 370ms 4.5MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 367ms 4.6MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 255ms 1.5MB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 663ms 2.3MB/s 高速"
+  - "\U0001F1FA\U0001F1F8美国 201ms 971KB/s 稳定"
+  - "\U0001F1FA\U0001F1F8美国 294ms 1.7MB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 411ms 359KB/s 可用"
+  - "\U0001F1FA\U0001F1F8美国 717ms 309KB/s 可用"
 - name: 地域-RO
   type: select
   proxies:
-  - "\U0001F1F7\U0001F1F4罗马尼亚 264ms 302KB/s 稳定"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 234ms 608KB/s 可用"
-  - "\U0001F1F7\U0001F1F4罗马尼亚 221ms 331KB/s 可用"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 211ms 5.4MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 197ms 2.3MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 250ms 2.1MB/s 全能"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 202ms 2.6MB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 223ms 358KB/s 稳定"
+  - "\U0001F1F7\U0001F1F4罗马尼亚 249ms 1.1MB/s 稳定"
+- name: 地域-DE
+  type: select
+  proxies:
+  - "\U0001F1E9\U0001F1EA德国 187ms 4.8MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 191ms 5.4MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 194ms 4.2MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 170ms 3.5MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 187ms 2.5MB/s 全能"
+  - "\U0001F1E9\U0001F1EA德国 156ms 1.2MB/s 稳定"
+  - "\U0001F1E9\U0001F1EA德国 383ms 732KB/s 稳定"
+- name: 地域-NL
+  type: select
+  proxies:
+  - "\U0001F1F3\U0001F1F1荷兰 222ms 4.4MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 259ms 4.6MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 297ms 4.4MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 252ms 3.9MB/s 全能"
+  - "\U0001F1F3\U0001F1F1荷兰 360ms 1.6MB/s 稳定"
 - name: 地域-GB
   type: select
   proxies:
-  - "\U0001F1EC\U0001F1E7英国 257ms 3.6MB/s 高速"
+  - "\U0001F1EC\U0001F1E7英国 266ms 4.8MB/s 全能"
+- name: 地域-ES
+  type: select
+  proxies:
+  - "\U0001F1EA\U0001F1F8西班牙 303ms 3.8MB/s 全能"
+- name: 地域-FR
+  type: select
+  proxies:
+  - "\U0001F1EB\U0001F1F7法国 177ms 526KB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 269ms 2MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 230ms 1.6MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 278ms 1.9MB/s 稳定"
+  - "\U0001F1EB\U0001F1F7法国 306ms 2MB/s 高速"
+- name: 地域-SG
+  type: select
+  proxies:
+  - "\U0001F1F8\U0001F1EC新加坡 248ms 1.5MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 283ms ≥5.7MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 221ms 3.8MB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 348ms ≥5.3MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 284ms 4.2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 437ms 3.6MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 382ms 1.7MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 272ms 3.5MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 270ms 2MB/s 高速"
+  - "\U0001F1F8\U0001F1EC新加坡 346ms 1.9MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 255ms 1MB/s 可用"
+  - "\U0001F1F8\U0001F1EC新加坡 233ms 261KB/s 稳定"
+  - "\U0001F1F8\U0001F1EC新加坡 301ms 1.4MB/s 可用"
+- name: 地域-LV
+  type: select
+  proxies:
+  - "\U0001F1F1\U0001F1FBLV 362ms 1.8MB/s 可用"
+- name: 地域-IL
+  type: select
+  proxies:
+  - "\U0001F1EE\U0001F1F1以色列 294ms 1.1MB/s 可用"
 rules:
 - MATCH,综合推荐
